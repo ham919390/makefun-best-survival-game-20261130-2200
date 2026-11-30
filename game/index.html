@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embervale — Last Hearth of the Vale</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; background: #10160e; height: 100%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    display: block; width: min(1280px, 96vw); height: auto;
+    image-rendering: auto; background: #1d2b1a;
+    border: 3px solid #3d5a34; border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+  }
+  #hint {
+    color: #9db08a; font-size: 13px; margin-top: 10px;
+    font-family: sans-serif;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">Embervale — an original survival game. WASD move, hold SPACE to gather, click to swing, E eat, Q meal, 1 campfire, 2 wall, 3 cook, F stoke. Survive the night.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
